@@ -1,68 +1,25 @@
-<p><img src="./assets/banner.svg" width="100%" alt="Faisal Bari. Designed in Figma, built in React and Next.js."></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/roof-night.svg"><img src="./assets/roof-day.svg" width="100%" align="top" alt="Rooftop billboard: Faisal Bari, web developer in Dhaka"></picture><a href="https://thriving-semifreddo-d3d12b.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/maison-night.svg"><img src="./assets/maison-day.svg" width="50%" align="top" alt="Maison Olfactive, a perfume shop"></picture></a><a href="https://lane-four-bict.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lane-night.svg"><img src="./assets/lane-day.svg" width="50%" align="top" alt="Lane Four, a swim school"></picture></a><a href="https://spanner-street.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/spanner-night.svg"><img src="./assets/spanner-day.svg" width="50%" align="top" alt="Spanner Street, a tool rental office"></picture></a><a href="https://wheelhand-landing.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/wheelhand-night.svg"><img src="./assets/wheelhand-day.svg" width="50%" align="top" alt="Wheelhand, a bike workshop"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/street-night.svg"><img src="./assets/street-day.svg" width="100%" align="top" alt="Street level: posters for React, Next.js, TypeScript, JavaScript, Tailwind, Node.js, Express, MongoDB, Firebase, Figma, Vite and Git, a tea stall with Faisal at his laptop, and a rickshaw passing by"></picture></p>
 
-I'm **Md. Arshadul Bari**, or Faisal for short, a web developer in Dhaka, Bangladesh. I turn Figma designs into fast, responsive sites with React, Next.js, TypeScript and Tailwind CSS, and I build full MERN apps when a project needs its own backend.
+**Every shop is open. Click one to walk in.**
 
-<p>
-  <a href="mailto:faisalbari193@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email me"></a>
-  <a href="https://www.fiverr.com/faisalbari421"><img src="./assets/btn-fiverr.svg" height="40" alt="Hire me on Fiverr"></a>
-  <a href="https://www.linkedin.com/in/md-arshadul-bari-1b7713350/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
-</p>
+I'm Md. Arshadul Bari, but Faisal is fine. The four businesses in this building are made up. The websites behind them are real, and I built them to practise different kinds of work. The street itself is SVG written in code, and it turns to night if your GitHub is in dark mode.
 
-## Selected projects
+| Shop | What's inside | Code |
+| :-- | :-- | :-- |
+| [Maison Olfactive](https://thriving-semifreddo-d3d12b.netlify.app) | A film that plays as you scroll, and a cart that works | [React, Vite](https://github.com/faisalbari193/fragrance_frontend) |
+| [Lane Four](https://lane-four-bict.vercel.app) | A landing page drawn in Figma, then built to match | [Next.js, TypeScript](https://github.com/faisalbari193/lane-four) |
+| [Spanner Street](https://spanner-street.vercel.app) | A dashboard showing who has rented what, and what's late | [Next.js, TypeScript](https://github.com/faisalbari193/spanner-street) |
+| [Wheelhand](https://wheelhand-landing.vercel.app) | Repair cards you can move from one stage to the next | [Next.js, TypeScript](https://github.com/faisalbari193/wheelhand-landing) |
 
-These are personal demo projects. The brands are fictional, and every one is live to try.
+<details>
+<summary><b>Go round the back</b>, where the servers are</summary>
+<br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://thriving-semifreddo-d3d12b.netlify.app"><img src="./assets/maison-olfactive.webp" width="100%" alt="Maison Olfactive, a perfume store whose film plays as you scroll"></a>
-      <h3>Maison Olfactive</h3>
-      <p>Perfume store with a film that plays as you scroll, plus a working cart.</p>
-      <p>React, Vite, Tailwind CSS</p>
-      <p><a href="https://thriving-semifreddo-d3d12b.netlify.app"><b>Live site</b></a> &nbsp; <a href="https://github.com/faisalbari193/fragrance_frontend">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://lane-four-bict.vercel.app"><img src="./assets/lane-four.webp" width="100%" alt="Lane Four, a swim school landing page"></a>
-      <h3>Lane Four</h3>
-      <p>Swim school landing page, designed in Figma first and then built to match.</p>
-      <p>Next.js, TypeScript, Figma</p>
-      <p><a href="https://lane-four-bict.vercel.app"><b>Live site</b></a> &nbsp; <a href="https://github.com/faisalbari193/lane-four">Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://spanner-street.vercel.app"><img src="./assets/spanner-street.webp" width="100%" alt="Spanner Street, an admin dashboard for a rental business"></a>
-      <h3>Spanner Street</h3>
-      <p>Admin dashboard for running the day-to-day of a rental business.</p>
-      <p>Next.js, TypeScript</p>
-      <p><a href="https://spanner-street.vercel.app"><b>Live site</b></a> &nbsp; <a href="https://github.com/faisalbari193/spanner-street">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://wheelhand-landing.vercel.app"><img src="./assets/wheelhand.webp" width="100%" alt="Wheelhand, a SaaS landing page"></a>
-      <h3>Wheelhand</h3>
-      <p>Landing page for repair-tracking software made for bike workshops.</p>
-      <p>Next.js, TypeScript</p>
-      <p><a href="https://wheelhand-landing.vercel.app"><b>Live site</b></a> &nbsp; <a href="https://github.com/faisalbari193/wheelhand-landing">Code</a></p>
-    </td>
-  </tr>
-</table>
+- [blood-donate](https://github.com/faisalbari193/blood-donate): MERN app for blood donors, volunteers and admins
+- [b2b-mart](https://github.com/faisalbari193/b2b-mart): wholesale marketplace with a cart and orders
+- [gardening-hub](https://github.com/faisalbari193/gardening-hub): a place to share and filter gardening tips
+- [ecommerce-backend](https://github.com/faisalbari193/ecommerce-backend): multi-vendor store API in Express and MongoDB, still being built
 
-### Full-stack and backend code
+</details>
 
-- [blood-donate](https://github.com/faisalbari193/blood-donate): MERN app for blood donors, volunteers and admins, each with their own dashboard
-- [b2b-mart](https://github.com/faisalbari193/b2b-mart): wholesale marketplace with product listings, a cart and order handling
-- [gardening-hub](https://github.com/faisalbari193/gardening-hub): community site for sharing and filtering gardening tips
-- [ecommerce-backend](https://github.com/faisalbari193/ecommerce-backend): multi-vendor store API in Express and MongoDB, in progress
-
-## What I work with
-
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, Node.js, Express, MongoDB, Firebase, Figma and Git">
-</picture></p>
-
-Right now I'm going deeper into Next.js, system design and backend architecture.
-
-## Work with me
-
-Have a Figma file, a page that needs rebuilding or a React app to finish? Write to [faisalbari193@gmail.com](mailto:faisalbari193@gmail.com) or find me on [Fiverr](https://www.fiverr.com/faisalbari421), [LinkedIn](https://www.linkedin.com/in/md-arshadul-bari-1b7713350/) and [Facebook](https://www.facebook.com/alexmercer478/).
+I'm usually at the tea stall, reading about system design and backend architecture. Come and say hello: [email](mailto:faisalbari193@gmail.com), [LinkedIn](https://www.linkedin.com/in/md-arshadul-bari-1b7713350/), [Facebook](https://www.facebook.com/alexmercer478/) or [Fiverr](https://www.fiverr.com/faisalbari421).
