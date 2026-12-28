@@ -1,128 +1,68 @@
-<!-- <p align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="500"/>
-</p> -->
-<!-- <p align="center">
-  <img src="https://media.giphy.com/media/fwbZnTftCXVocKzfxR/giphy.gif" width="500"/>
-</p> -->
-<p align="center">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="500"/>
-</p>
+<p><img src="./assets/banner.svg" width="100%" alt="Faisal Bari. Designed in Figma, built in React and Next.js."></p>
 
-<!-- <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Hi+I'm+Md.+Arshadul+Bari;Full-Stack+MERN+Developer;Open+Source+Enthusiast;Building+scalable+web+apps!">
-</p> -->
-📈 Profile Views
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Mdyeasinkhan4&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+I'm **Md. Arshadul Bari**, or Faisal for short, a web developer in Dhaka, Bangladesh. I turn Figma designs into fast, responsive sites with React, Next.js, TypeScript and Tailwind CSS, and I build full MERN apps when a project needs its own backend.
 
----
-
-<!-- Header Typing Effect -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Hi+I'm+Md.+Arshadul+Bari;Full-Stack+MERN+Developer;Open+Source+Enthusiast;Building+scalable+web+apps!">
-</p>
-
----
-
-<!-- Banner (Optional: Uncomment if you want to use) -->
-<!-- 
-<p align="center">
-  <img src="your-banner-image-link-here" width="100%">
-</p>
--->
-
----
-
-## 🚀 About Me  
-
-👋 Hey there! I'm **Md. Arshadul Bari**, a passionate **Full-Stack MERN Developer** from Bangladesh. I love building modern, scalable, and user-friendly web applications.
-
-🔭 **Currently Working On:**  
-- Full-stack applications using **MERN Stack (MongoDB, Express, React, Node.js)**  
-- Secure authentication with **Firebase & JWT**  
-- Performance-optimized and scalable backend systems  
-
-🌱 **Currently Learning:**  
-- Advanced **React.js & Next.js**  
-- System design & backend architecture  
-- Web performance optimization  
-
-💬 **Ask me about:**  
-- React, Node.js, Express, MongoDB, Firebase  
-- REST APIs, Authentication, Full-Stack Development  
-
-📫 **Reach me at:** **faisalbari193@gmail.com**
-
----
-
-## 🌐 Connect with Me  
-
-<p align="left">
-  <a
-    href="https://www.linkedin.com/in/md-arshadul-bari-1b7713350/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    <img
-      src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
-
-   <a href="https://www.facebook.com/alexmercer478/">
-  <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-</a>
-</p>
-
----
-
-## 💻 Tech Stack  
-
-### 🌟 Frontend  
 <p>
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DaisyUI-%235A0EF8.svg?style=for-the-badge&logo=daisyui&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
+  <a href="mailto:faisalbari193@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email me"></a>
+  <a href="https://www.fiverr.com/faisalbari421"><img src="./assets/btn-fiverr.svg" height="40" alt="Hire me on Fiverr"></a>
+  <a href="https://www.linkedin.com/in/md-arshadul-bari-1b7713350/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
 </p>
 
-### 🔧 Backend & Database  
-<p>
-  <img src="https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-%23000000.svg?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens"/>
-</p>
+## Selected projects
 
-### 🛠 Tools & Platforms  
-<p>
-  <img src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+These are personal demo projects. The brands are fictional, and every one is live to try.
 
----
-## 💡 What I’m Building  
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://thriving-semifreddo-d3d12b.netlify.app"><img src="./assets/maison-olfactive.webp" width="100%" alt="Maison Olfactive, a perfume store whose film plays as you scroll"></a>
+      <h3>Maison Olfactive</h3>
+      <p>Perfume store with a film that plays as you scroll, plus a working cart.</p>
+      <p>React, Vite, Tailwind CSS</p>
+      <p><a href="https://thriving-semifreddo-d3d12b.netlify.app"><b>Live site</b></a> &nbsp; <a href="https://github.com/faisalbari193/fragrance_frontend">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://lane-four-bict.vercel.app"><img src="./assets/lane-four.webp" width="100%" alt="Lane Four, a swim school landing page"></a>
+      <h3>Lane Four</h3>
+      <p>Swim school landing page, designed in Figma first and then built to match.</p>
+      <p>Next.js, TypeScript, Figma</p>
+      <p><a href="https://lane-four-bict.vercel.app"><b>Live site</b></a> &nbsp; <a href="https://github.com/faisalbari193/lane-four">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://spanner-street.vercel.app"><img src="./assets/spanner-street.webp" width="100%" alt="Spanner Street, an admin dashboard for a rental business"></a>
+      <h3>Spanner Street</h3>
+      <p>Admin dashboard for running the day-to-day of a rental business.</p>
+      <p>Next.js, TypeScript</p>
+      <p><a href="https://spanner-street.vercel.app"><b>Live site</b></a> &nbsp; <a href="https://github.com/faisalbari193/spanner-street">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://wheelhand-landing.vercel.app"><img src="./assets/wheelhand.webp" width="100%" alt="Wheelhand, a SaaS landing page"></a>
+      <h3>Wheelhand</h3>
+      <p>Landing page for repair-tracking software made for bike workshops.</p>
+      <p>Next.js, TypeScript</p>
+      <p><a href="https://wheelhand-landing.vercel.app"><b>Live site</b></a> &nbsp; <a href="https://github.com/faisalbari193/wheelhand-landing">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-🔹 Modern full-stack web applications  
-🔹 Secure authentication systems  
-🔹 Scalable REST APIs  
-🔹 User-friendly and responsive UI  
+### Full-stack and backend code
 
----
+- [blood-donate](https://github.com/faisalbari193/blood-donate): MERN app for blood donors, volunteers and admins, each with their own dashboard
+- [b2b-mart](https://github.com/faisalbari193/b2b-mart): wholesale marketplace with product listings, a cart and order handling
+- [gardening-hub](https://github.com/faisalbari193/gardening-hub): community site for sharing and filtering gardening tips
+- [ecommerce-backend](https://github.com/faisalbari193/ecommerce-backend): multi-vendor store API in Express and MongoDB, in progress
 
-## ✍️ Developer Quote  
+## What I work with
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox"/>
-</p>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, Node.js, Express, MongoDB, Firebase, Figma and Git">
+</picture></p>
 
----
+Right now I'm going deeper into Next.js, system design and backend architecture.
 
-⭐ **Feel free to check out my repositories and contribute!**
+## Work with me
 
----
- Proudly created with ❤️ by Faisal Bari
+Have a Figma file, a page that needs rebuilding or a React app to finish? Write to [faisalbari193@gmail.com](mailto:faisalbari193@gmail.com) or find me on [Fiverr](https://www.fiverr.com/faisalbari421), [LinkedIn](https://www.linkedin.com/in/md-arshadul-bari-1b7713350/) and [Facebook](https://www.facebook.com/alexmercer478/).
