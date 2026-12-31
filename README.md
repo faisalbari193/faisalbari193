@@ -1,6 +1,6 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-night.webp"><img src="./assets/hero-day.webp" width="100%" align="top" alt="My real desk in Dhaka. The wall behind it reads Faisal Bari, full stack web developer, in painted Bangla letters. A TO-LET notice says open to work. One monitor types JavaScript with Bangla names and the other shows four of my projects."></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/desk-night.webp"><img src="./assets/desk-day.webp" width="100%" align="top" alt="My desk in Dhaka. The wall behind it reads Faisal Bari, full stack web developer, in painted Bangla letters. A TO-LET notice says open to work. One monitor types JavaScript with Bangla names and the other shows four of my projects."></picture></p>
 
-I'm **Md. Arshadul Bari**, or Faisal. This is my real desk in Dhaka. Walls here are covered in painted signs, a habit we call দেয়াল লিখন (writing on the wall), so I painted mine.
+I'm **Md. Arshadul Bari**, or Faisal. This is my desk in Dhaka, tidied up for the photo. Walls here are covered in painted signs, a habit we call দেয়াল লিখন (writing on the wall), so I painted mine.
 
 The big red letters are my name, and the blue line says full stack web developer. The small sign says "No dropping bugs here". The TO-LET notice is real: I'm open to work.
 
